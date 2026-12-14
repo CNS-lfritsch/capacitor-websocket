@@ -25,6 +25,7 @@ let package = Package(
             name: "MeecodeCapacitorWebsocket",
             dependencies: [
                 .product(name: "Capacitor", package: "capacitor-swift-pm"),
+                .product(name: "Cordova", package: "capacitor-swift-pm"),
                 .product(name: "Starscream", package: "Starscream")
             ],
             path: "ios/Plugin",
